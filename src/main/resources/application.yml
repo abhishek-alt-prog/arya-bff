@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: arya-bff
+  data:
+    mongodb:
+      uri: mongodb://192.168.1.100:27017/arya_learning
+      database: arya_learning
+
+server:
+  port: 8080
+
+# CORS configuration
+app:
+  cors:
+    allowed-origins: "*"
+    allowed-methods: GET,POST,PUT,DELETE,OPTIONS
+    allowed-headers: "*"
+
+logging:
+  level:
+    com.arya.bff: DEBUG
+    org.springframework.data.mongodb: INFO
