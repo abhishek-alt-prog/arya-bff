@@ -117,6 +117,7 @@ public class AssessmentService {
                     .givenAnswer(answer.getGivenAnswer())
                     .correctAnswer(correctAnswer)
                     .correct(correct)
+                    .timeSpentSeconds(answer.getTimeSpentSeconds())
                     .build();
         }).collect(Collectors.toList());
     }

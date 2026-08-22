@@ -31,5 +31,6 @@ public class AssessmentSubmitDTO {
     public static class AnswerDTO {
         private String questionId;
         private String givenAnswer;
+        private Integer timeSpentSeconds;
     }
 }

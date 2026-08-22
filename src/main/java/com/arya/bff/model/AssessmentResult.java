@@ -42,5 +42,6 @@ public class AssessmentResult {
         private String givenAnswer;
         private String correctAnswer;
         private boolean correct;
+        private Integer timeSpentSeconds;
     }
 }

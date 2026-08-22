@@ -55,8 +55,10 @@ public class Lesson {
     public static class LessonContent {
         private String title;
         private String introduction; // Mascot greeting text
+        private String audioUrl;
         private List<ContentSection> sections;
         private String summary; // Recap at the end
+        private String summaryAudioUrl;
     }
 
     @Data
@@ -68,6 +70,7 @@ public class Lesson {
         private String body; // Main explanation text
         private String imageDescription; // Description for image generation
         private String imageUrl; // URL to the illustration
+        private String audioUrl; // URL to the audio voiceover
         private String funFact; // Optional fun fact for engagement
     }
 
@@ -79,6 +82,7 @@ public class Lesson {
         private String id;
         private QuestionType type;
         private String questionText;
+        private String audioUrl;
         private String hint; // Optional hint for the child
 
         // For MCQ

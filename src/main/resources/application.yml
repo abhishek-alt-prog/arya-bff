@@ -3,7 +3,7 @@ spring:
     name: arya-bff
   data:
     mongodb:
-      uri: mongodb://192.168.1.100:27017/arya_learning
+      uri: mongodb://localhost:27017/arya_learning
       database: arya_learning
 
 server:
